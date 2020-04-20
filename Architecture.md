@@ -17,5 +17,3 @@
 ### 8. Optimize for cost
 ### 9. Caching
 ### 10. Security
-
-## MicroService
