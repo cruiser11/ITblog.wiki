@@ -1,3 +1,3 @@
-#[Architecture](https://github.com/cruiser11/ITblog/wiki/Architecture)
+[Architecture](https://github.com/cruiser11/ITblog/wiki/Architecture)
 
-# Operations
+[Operations](https://github.com/cruiser11/ITblog/wiki/Operations)
