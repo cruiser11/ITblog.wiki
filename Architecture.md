@@ -1,10 +1,10 @@
 # Architecture
 ## Well-architected framewrok
-### 1.Security
-### 2.Reliability
-### 3.Performance efficiency
-### 4.Cost optimization
-### 5.Operation excellence
+### 1. Security
+### 2. Reliability
+### 3. Performance efficiency
+### 4. Cost optimization
+### 5. Operation excellence
 
 ## Best practise
 ### 1. Scalability
@@ -17,3 +17,5 @@
 ### 8. Optimize for cost
 ### 9. Caching
 ### 10. Security
+
+## MicroService
